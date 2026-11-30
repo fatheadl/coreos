@@ -300,7 +300,7 @@ services:
       #- traefik.http.routers.homeassistant.middlewares=my-GeoBlock@file,simpleAuth@file
       
   homebridge:
-    image: ghcr.io/homebridge/homebridge:ubuntu@sha256:f521cfbc8ff88bcf9d01d6a60a1127cf6aab972cb721eca1598a90f601190975
+    image: ghcr.io/homebridge/homebridge:ubuntu@sha256:8af44823a98e90a4e99ac9fe12f483f8f9a712c0ace7fa290a2fc3ad9e8e0608
     container_name: homebridge
     environment:
       - TZ=${TIMEZONE}
